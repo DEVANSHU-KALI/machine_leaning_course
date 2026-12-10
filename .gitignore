@@ -1,6 +1,4 @@
 # Ignore a folder with spaces (must end with /)
-my datasets/
-raw image files/
 12.Machine Learning Technique for Phishing Website Detection/
 kaggle/
 ML/
@@ -8,8 +6,6 @@ ml data for models/
 ml screen recordings/
 S01 - Machine-Learning-A-Z-Codes-Datasets/
 S13 & S23 - Machine Learning A-Z (Model Selection)/
-
-
 
 # Ignore a specific file with spaces
 secret notes.txt
